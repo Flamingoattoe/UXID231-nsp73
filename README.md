@@ -21,3 +21,6 @@ The AI use and policy is that it is acceptable to use but must be declared and s
 AI: Create code for remaining projects, Countdown Clock, Stained Glass Lamp, and Shady Leaves, following the same structure as the Air Purifier project section. Each project has a title, description, and a series of images with appropriate alt text and figcaptions that uses all images within provided image of "images" folder
 
 AI: How to add spacing between links in a navigation bar?
+AI: Rewrite, without changing any code to be organized and easier to read
+AI: How to add a looping video
+AI: How to format to be mobile friendly without effecting desktop styling + conversions for current sizes for a 375px display.

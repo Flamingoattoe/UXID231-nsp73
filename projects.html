@@ -1,14 +1,11 @@
-
+<!--AI rewrite, without changing any code to be organized and easier to read-->
 <!doctype html>
 <html lang="en">
     <head>
-        <meta charset="utf-8" />
-        <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1, viewport-fit=cover"
-        />
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
         <title>Projects | Noah Platts</title>
-        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="styles.css">
     </head>
 
     <body>
@@ -16,7 +13,7 @@
             <nav aria-label="Main Navigation">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="projects.html" class="current-page">Projects</a>
+                <a href="projects.html" class="current-page" aria-current="page">Projects</a>
             </nav>
         </header>
 
@@ -29,287 +26,158 @@
                     2023-2028.
                 </p>
 
-                <!-- AIR PURIFIER -->
-                <section class="project-card">
+                <section class="project-card" id="air-purifier">
                     <h2>Air Purifier</h2>
 
                     <p>
-                        A product design project exploring the construction,
-                        components, and assembly of an air purifier.
+                        A project exploring the construction, components, and assembly of an air purifier
+                        with heavy focus on accessibility and repairability in mind. With a final design that is screwless and requires no tools to repair/clean
                     </p>
 
-                    <div class="project-images">
+                    <div class="air-purifier">
                         <figure>
-                            <img
-                                src="images/3d model of air purifier.png"
-                                alt="Isometric view of the air purifier"
-                            />
+                            <img src="images/3d_model_of_air_purifier.png" alt="Isometric view of the air purifier" loading="lazy">
+                        </figure>
+                        
+                        <figure>
+                            <img src="images/exploded_drawing_of_air_purifier.png" alt="Exploded CAD drawing of an air purifier project completed sophomore year" loading="lazy">
+                            <figcaption>Exploded drawing showing the major components of the air purifier.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/exploded_drawing_of_air_purifier.png"
-                                alt="Exploded CAD drawing of an air purifier project completed sophomore year"
-                            />
-                            <figcaption>
-                                Exploded drawing showing the major components of the air purifier.
-                            </figcaption>
+                            <img src="images/exploded_view_of_air_purifier.png" alt="Exploded CAD model of an air purifier project completed sophomore year" loading="lazy">
+                            <figcaption>Exploded CAD model showing how the components fit together.</figcaption>
                         </figure>
 
+                        <!--How to add a looping video-->
                         <figure>
-                            <img
-                                src="images/exploded_view_of_air_purifier.png"
-                                alt="Exploded CAD model of an air purifier project completed sophomore year"
-                            />
-                            <figcaption>
-                                Exploded CAD model showing how the components fit together.
-                            </figcaption>
+                            <video autoplay muted loop playsinline controls preload="metadata">
+                                 <source src="videos/exploded_view_of_air_purifier_animation.mp4" type="video/mp4" />
+                            </video>
+                            <figcaption> Animation of the components.</figcaption>
                         </figure>
                     </div>
                 </section>
 
-                <!-- AI: Create code for remaining projects, Countdown Clock, Stained Glass Lamp, and Shady Leaves, following the same structure as the Air Purifier project section. Each project has a title, description, and a series of images with appropriate alt text and figcaptions that uses all images within provided image of "images" folder -->
-                <!-- CLOCK -->
-                <section class="project-card">
+                <section class="project-card" id="countdown-clock">
                     <h2>Countdown Clock</h2>
 
                     <p>
-                        A desk clock with an internal "life timer" that speeds up when a cigarette is dispensed.
+                        A desk clock with an internal "life timer" that speeds up
+                        when a cigarette is dispensed through user entered data and medical studies. Emphasizing the dangers and real cost of smoking.
                     </p>
 
                     <div class="project-images">
                         <figure>
-                            <img
-                                src="images/3D model of clock.png"
-                                alt="3D model of the clock design"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                3D model of the clock — digital design and form development.
-                            </figcaption>
+                            <img src="images/3d_model_of_clock.png" alt="3D model of the clock design" loading="lazy">
+                            <figcaption>3D model of the clock — digital design and form development.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Clock 3D print front.jpg"
-                                alt="Front view of the 3D-printed clock prototype"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Front view of the 3D-printed clock prototype.
-                            </figcaption>
+                            <img src="images/clock_3d_print_front.jpg" alt="Front view of the 3D-printed clock prototype" loading="lazy">
+                            <figcaption>Front view of the 3D-printed clock prototype.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Clock 3D print inside.jpg"
-                                alt="Interior of the 3D-printed clock prototype"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Inside view showing the clock's internal space.
-                            </figcaption>
+                            <img src="images/clock_3d_print_inside.jpg" alt="Interior of the 3D-printed clock prototype" loading="lazy">
+                            <figcaption>Inside view showing the clock's internal space.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/clock 3D print prototype.jpg"
-                                alt="Clock prototype during 3D printing and assembly development"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                In-progress prototype during development.
-                            </figcaption>
-                        </figure>
-
-                        <figure>
-                            <img
-                                src="images/Clock 3D print top house.jpg"
-                                alt="Top housing of the 3D-printed clock"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Top housing — enclosure design and construction.
-                            </figcaption>
+                            <img src="images/clock_3d_print_prototype.jpg" alt="Clock prototype during 3D printing and assembly development" loading="lazy">
+                            <figcaption>In-progress prototype during development.</figcaption>
                         </figure>
                     </div>
                 </section>
 
-                <!-- STAINED GLASS LAMP -->
-                <section class="project-card">
+                <section class="project-card" id="stained-glass-lamp">
                     <h2>Stained Glass Lamp</h2>
 
                     <p>
-                        A lighting project exploring stained glass, craftsmanship,
+                        A project exploring uses for off-cut and throwaway stained glass pieces in a way that displays craftsmanship,
                         materiality, and the relationship between light and color.
                     </p>
 
                     <div class="project-images">
                         <figure>
-                            <img
-                                src="images/Glass light beauty shot front 2.jpg"
-                                alt="Front beauty shot of the stained glass lamp"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Front beauty shot of the finished lamp.
-                            </figcaption>
+                            <img src="images/glass_light_beauty_shot_front_2.jpg" alt="Front beauty shot of the stained glass lamp" loading="lazy">
+                            <figcaption>Front beauty shot of the finished lamp.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light beauty shot side.jpg"
-                                alt="Side beauty shot showing the stained glass lamp's form"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Side beauty shot showing the lamp's overall form.
-                            </figcaption>
+                            <img src="images/glass_light_beauty_shot_side.jpg" alt="Side beauty shot showing the stained glass lamp's form" loading="lazy">
+                            <figcaption>Side beauty shot showing the lamp's overall form.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light finished unlit.jpg"
-                                alt="Finished stained glass lamp photographed while unlit"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Finished lamp with the light switched off.
-                            </figcaption>
+                            <img src="images/glass_light_finished_unlit.jpg" alt="Finished stained glass lamp photographed while unlit" loading="lazy">
+                            <figcaption>Finished lamp with the light switched off.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/glass light finished unlit top.jpg"
-                                alt="Top view of the finished unlit stained glass lamp"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Top view showing the lamp's construction and glass layout.
-                            </figcaption>
+                            <img src="images/glass_light_finished_unlit_top.jpg" alt="Top view of the finished unlit stained glass lamp" loading="lazy">
+                            <figcaption>Top view showing the lamp's construction and glass layout.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light process 50%.jpg"
-                                alt="Stained glass lamp during the construction process"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                In-progress photograph showing the lamp at approximately
-                                50% completion.
-                            </figcaption>
+                            <img src="images/glass_light_process_50.jpg" alt="Stained glass lamp during the construction process" loading="lazy">
+                            <figcaption>In-progress photograph showing the lamp at approximately 50% completion.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light mold.jpg"
-                                alt="Mold used during the stained glass lamp development process"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Mold used during the lamp's development.
-                            </figcaption>
+                            <img src="images/glass_light_mold.jpg" alt="Mold used during the stained glass lamp development process" loading="lazy">
+                            <figcaption>Mold used during the lamp's development.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light 3D print size study.jpg"
-                                alt="3D-printed size study for the stained glass lamp"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                3D-printed size study for exploring proportions.
-                            </figcaption>
+                            <img src="images/glass_light_3d_print_size_study.jpg" alt="3D-printed size study for the stained glass lamp" loading="lazy">
+                            <figcaption>3D-printed size study for exploring proportions.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Glass light sketch final.jpg"
-                                alt="Final design sketch for the stained glass lamp"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                Final design sketch documenting the concept.
-                            </figcaption>
+                            <img src="images/glass_light_sketch_final.jpg" alt="Final design sketch for the stained glass lamp" loading="lazy">
+                            <figcaption>Final design sketch documenting the concept.</figcaption>
                         </figure>
                     </div>
                 </section>
 
-                <!-- SHADY LEAVES -->
-                <section class="project-card">
+                <section class="project-card" id="shady-leaves">
                     <h2>Shady Leaves</h2>
 
                     <p>
-                        A product design project exploring a plant shading system
-                        designed to help protect plants from excessive sunlight and UV
-                        exposure while integrating into an outdoor garden environment.
+                        A project exploring ways to protect plants in an urban setting from excessive sunlight
+                        and UV exposure while integrating into an outdoor garden environment.
                     </p>
+
                     <div class="project-images">
                         <figure>
-                            <img
-                                src="images/shady leaves research.png"
-                                alt="Research supporting the Shady Leaves product concept"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **Research:** Background research informing the product design.
-                            </figcaption>
-                        </figure>
-                        
-                        <figure>
-                            <img
-                                src="images/shady leaves drawing research.png"
-                                alt="Early drawings and research for the Shady Leaves project"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **Design Development:** Early drawings and research exploring possible solutions.
-                            </figcaption>
+                            <img src="images/shady_leaves_research.png" alt="Research supporting the Shady Leaves product concept" loading="lazy">
+                            <figcaption><strong>Research:</strong> Background research informing the product design.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/shady leaves CAD drawings.png"
-                                alt="CAD drawings documenting the Shady Leaves product design"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **CAD Drawings:** Technical drawings showing the product's design.
-                            </figcaption>
+                            <img src="images/shady_leaves_drawing_research.png" alt="Early drawings and research for the Shady Leaves project" loading="lazy">
+                            <figcaption><strong>Design Development:</strong> Early drawings and research exploring possible solutions.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/shady leaves exploded view.png"
-                                alt="Exploded view showing the components of the Shady Leaves design"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **Exploded View:** Breakdown of the product's individual components.
-                            </figcaption>
+                            <img src="images/shady_leaves_cad_drawings.png" alt="CAD drawings documenting the Shady Leaves product design" loading="lazy">
+                            <figcaption><strong>CAD Drawings:</strong> Technical drawings showing the product's design.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/shady leaves scene.png"
-                                alt="Outdoor scene showing the Shady Leaves plant shading concept"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **Product Scene:** Drawn scenes of how the product would be used
-                            </figcaption>
+                            <img src="images/shady_leaves_exploded_view.png" alt="Exploded view showing the components of the Shady Leaves design" loading="lazy">
+                            <figcaption><strong>Exploded View:</strong> Breakdown of the product's individual components.</figcaption>
                         </figure>
 
                         <figure>
-                            <img
-                                src="images/Shady leaves how it works page.png"
-                                alt="Presentation page explaining how the Shady Leaves product works"
-                                loading="lazy"
-                            />
-                            <figcaption>
-                                **How It Works:** Explanation of the product's features and operation.
-                            </figcaption>
+                            <img src="images/shady_leaves_scene.png" alt="Outdoor scene showing the Shady Leaves plant shading concept" loading="lazy">
+                            <figcaption><strong>Product Scene:</strong> Drawn scenes showing how the product would be used.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <img src="images/shady_leaves_how_it_works_page.png" alt="Presentation page explaining how the Shady Leaves product works" loading="lazy">
+                            <figcaption><strong>How It Works:</strong> Explanation of the product's features and operation.</figcaption>
                         </figure>
                     </div>
                 </section>
@@ -317,46 +185,26 @@
         </main>
 
         <footer>
-             <h2>Get in Touch</h2>
+            <h2>Get in Touch</h2>
 
             <p>
                 Email:
-                <a href="mailto:plattsn5@gmail.com">
-                    plattsn5@gmail.com
-                </a>
+                <a href="mailto:plattsn5@gmail.com">plattsn5@gmail.com</a>
             </p>
+
             <p>
                 School Email:
-                 <a href="mailto:nsp73@drexel.edu">
-                     nsp73@drexel.edu
-                </a>
+                <a href="mailto:nsp73@drexel.edu">nsp73@drexel.edu</a>
             </p>
 
             <h3>Follow me on Social Media</h3>
 
             <div class="hero-buttons">
-                <a
-                    class="social-link-linkedin"
-                    href="https://www.linkedin.com/in/noah-platts-988a05419/?isSelfProfile=true"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    LinkedIn
-                </a>
-
-                |
-
-                <a
-                    class="social-link-facebook"
-                    href="https://www.facebook.com/noah.platts.3"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Facebook
-                </a>
+                <a class="social-link-linkedin" href="https://www.linkedin.com/in/noah-platts-988a05419/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="social-link-facebook" href="https://www.facebook.com/noah.platts.3" target="_blank" rel="noopener noreferrer">Facebook</a>
             </div>
 
-            <p>&copy;2026 Noah Platts.</p>
+            <p>&copy; 2026 Noah Platts. All rights reserved.</p>
         </footer>
     </body>
 </html>
