@@ -23,4 +23,5 @@ AI: Create code for remaining projects, Countdown Clock, Stained Glass Lamp, and
 AI: How to add spacing between links in a navigation bar?
 AI: Rewrite, without changing any code to be organized and easier to read
 AI: How to add a looping video
-AI: How to format to be mobile friendly without effecting desktop styling + conversions for current sizes for a 375px display.
+AI: How to format to be mobile friendly without effecting desktop styling + conversions for current sizes for a 375px display
+AI: How to prevent link from changing color after being clicked

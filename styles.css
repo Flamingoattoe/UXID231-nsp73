@@ -113,6 +113,13 @@ a.social-link-facebook {
     margin-left: 2rem;
 }
 
+/*How to prevent link from changing color after being clicked*/
+a,
+a:visited {
+    color: var(--color-link);
+    text-decoration: none;
+}
+
 main {
     width: 100%;
     max-width: 1100px;
